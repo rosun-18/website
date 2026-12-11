@@ -371,7 +371,8 @@ Publish the website in the given URL.
 </body>
 </html>
 # OUTPUT:
- <img src="restaurent screenshot.png"
+ <img width="1900" height="906" alt="restaurent screenshot" src="https://github.com/user-attachments/assets/c42da9c4-9add-468b-82d3-9b2a592dcc34" />
+
 
 # RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
